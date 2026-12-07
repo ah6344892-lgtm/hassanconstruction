@@ -1,0 +1,1316 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HASSAN CONSTRUCTION COMPANY | Residential & Commercial Construction in Lahore</title>
+    <meta name="description" content="HASSAN CONSTRUCTION COMPANY - Residential & Commercial Construction in Lahore, Pakistan. We turn your construction ideas into reality through professional planning & construction services.">
+    <link rel="icon" type="image/jpeg" href="https://scontent.fbhv1-1.fna.fbcdn.net/v/t39.30808-6/899447181_1605364158273023_1750859812721453980_n.jpg?stp=dst-jpg_tt6&cstp=mx1254x1254&ctp=s1254x1254&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=6ee11a&_nc_ohc=oHptXkcvew4Q7kNvwGf-NFK&_nc_oc=Adpb-gJo3ExlCdHnQ_J2Qzurrk3aY7l3Y-oiwPR1AiG6M1pWJ_-mXQiBDa4Y1kW6NBw&_nc_zt=23&_nc_ht=scontent.fbhv1-1.fna&_nc_gid=ouoR_-kGRe83fABIFdM5uA&_nc_ss=7b3a8&oh=00_AQVZblgdevLJDi26kib9unBapUkbtBVYZ_PXXFnit8XiKg&oe=6B1CC186">
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Google Fonts: Plus Jakarta Sans, Space Grotesk & Noto Nastaliq Urdu / Noto Sans Arabic -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Nastaliq+Urdu:wght@400;600;700&family=Noto+Sans+Arabic:wght@400;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        obsidian: {
+                            950: '#070A10',
+                            900: '#0B0F17',
+                            850: '#111724',
+                            800: '#161F30',
+                        },
+                        gold: {
+                            300: '#FCD34D',
+                            400: '#FBBF24',
+                            500: '#F59E0B',
+                            600: '#D97706',
+                            700: '#B45309',
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Plus Jakarta Sans', 'sans-serif'],
+                        display: ['Space Grotesk', 'Plus Jakarta Sans', 'sans-serif'],
+                        urdu: ['Noto Sans Arabic', 'Noto Nastaliq Urdu', 'serif'],
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        /* Core Box Model & Anti-Overflow */
+        *, *::before, *::after {
+            box-sizing: border-box;
+        }
+        html, body {
+            max-width: 100%;
+            overflow-x: hidden;
+            background-color: #0B0F17;
+            color: #F8FAFC;
+            font-family: 'Plus Jakarta Sans', sans-serif;
+        }
+
+        /* Bilingual Urdu RTL Support */
+        html[dir="rtl"] body {
+            font-family: 'Noto Sans Arabic', 'Plus Jakarta Sans', sans-serif;
+        }
+        html[dir="rtl"] .urdu-heading {
+            font-family: 'Noto Nastaliq Urdu', 'Noto Sans Arabic', serif;
+            line-height: 2.2 !important;
+        }
+        html[dir="rtl"] .urdu-body {
+            line-height: 1.95;
+        }
+
+        /* Fluid Responsive Typography */
+        .hero-title {
+            font-size: clamp(2rem, 5.2vw, 4.1rem);
+            line-height: 1.12;
+        }
+        html[dir="rtl"] .hero-title {
+            font-size: clamp(1.75rem, 4.5vw, 3.4rem);
+            line-height: 2.15;
+        }
+        .section-title {
+            font-size: clamp(1.65rem, 3.8vw, 2.75rem);
+            line-height: 1.2;
+        }
+        html[dir="rtl"] .section-title {
+            font-size: clamp(1.45rem, 3.3vw, 2.35rem);
+            line-height: 2.15;
+        }
+
+        /* Subtle Architectural Blueprint Grid Background */
+        .blueprint-grid {
+            background-size: 48px 48px;
+            background-image: 
+                linear-gradient(to right, rgba(245, 158, 11, 0.045) 1px, transparent 1px),
+                linear-gradient(to bottom, rgba(245, 158, 11, 0.045) 1px, transparent 1px);
+        }
+
+        /* Glassmorphic Header & Cards */
+        .glass-header {
+            background: rgba(11, 15, 23, 0.88);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+        }
+        .glass-card {
+            background: linear-gradient(145deg, rgba(22, 31, 48, 0.78) 0%, rgba(11, 15, 23, 0.92) 100%);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            transition: transform 0.4s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.4s ease, box-shadow 0.4s ease;
+        }
+        @media (hover: hover) {
+            .glass-card:hover {
+                transform: translateY(-6px);
+                border-color: rgba(245, 158, 11, 0.45);
+                box-shadow: 0 24px 48px -12px rgba(0, 0, 0, 0.65), 0 0 24px rgba(245, 158, 11, 0.12);
+            }
+        }
+
+        /* Scroll-Triggered Reveal Animations */
+        .reveal-up {
+            opacity: 0;
+            transform: translateY(32px);
+            transition: opacity 0.8s cubic-bezier(0.22, 1, 0.36, 1), transform 0.8s cubic-bezier(0.22, 1, 0.36, 1);
+        }
+        .reveal-left {
+            opacity: 0;
+            transform: translateX(-36px);
+            transition: opacity 0.8s cubic-bezier(0.22, 1, 0.36, 1), transform 0.8s cubic-bezier(0.22, 1, 0.36, 1);
+        }
+        .reveal-right {
+            opacity: 0;
+            transform: translateX(36px);
+            transition: opacity 0.8s cubic-bezier(0.22, 1, 0.36, 1), transform 0.8s cubic-bezier(0.22, 1, 0.36, 1);
+        }
+        .reveal-scale {
+            opacity: 0;
+            transform: scale(0.94);
+            transition: opacity 0.75s cubic-bezier(0.22, 1, 0.36, 1), transform 0.75s cubic-bezier(0.22, 1, 0.36, 1);
+        }
+        .is-visible {
+            opacity: 1 !important;
+            transform: translate(0, 0) scale(1) !important;
+        }
+
+        /* Stagger Delays */
+        .delay-100 { transition-delay: 100ms; }
+        .delay-200 { transition-delay: 200ms; }
+        .delay-300 { transition-delay: 300ms; }
+        .delay-400 { transition-delay: 400ms; }
+
+        /* Continuous Ambient Animations */
+        @keyframes floatSlow {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-10px); }
+        }
+        .animate-float {
+            animation: floatSlow 5s ease-in-out infinite;
+        }
+
+        @keyframes kenBurns {
+            0% { transform: scale(1); }
+            100% { transform: scale(1.08); }
+        }
+        .animate-ken-burns {
+            animation: kenBurns 18s ease-in-out infinite alternate;
+        }
+
+        @keyframes pulseGlow {
+            0% { box-shadow: 0 0 0 0 rgba(34, 197, 94, 0.65); }
+            70% { box-shadow: 0 0 0 16px rgba(34, 197, 94, 0); }
+            100% { box-shadow: 0 0 0 0 rgba(34, 197, 94, 0); }
+        }
+        .whatsapp-glow {
+            animation: pulseGlow 2.2s infinite;
+        }
+
+        /* Custom Range Slider for Cost Estimator */
+        input[type="range"] {
+            -webkit-appearance: none;
+            appearance: none;
+            background: rgba(255, 255, 255, 0.12);
+            height: 8px;
+            border-radius: 999px;
+            outline: none;
+        }
+        input[type="range"]::-webkit-slider-thumb {
+            -webkit-appearance: none;
+            appearance: none;
+            width: 22px;
+            height: 22px;
+            border-radius: 50%;
+            background: #F59E0B;
+            cursor: pointer;
+            border: 3px solid #0B0F17;
+            box-shadow: 0 0 12px rgba(245, 158, 11, 0.8);
+            transition: transform 0.2s ease;
+        }
+        input[type="range"]::-webkit-slider-thumb:hover {
+            transform: scale(1.18);
+        }
+
+        /* Hide scrollbars on filter row */
+        .no-scrollbar::-webkit-scrollbar { display: none; }
+        .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    </style>
+</head>
+<body class="bg-obsidian-900 text-slate-100 antialiased selection:bg-gold-500 selection:text-obsidian-950 pb-16 sm:pb-0">
+
+    <!-- Architectural Blueprint Preloader -->
+    <div id="preloader" class="fixed inset-0 z-[100] bg-obsidian-950 flex flex-col items-center justify-center transition-opacity duration-700">
+        <div class="relative w-24 h-24 flex items-center justify-center mb-4">
+            <div class="absolute inset-0 rounded-full border-2 border-gold-500/40 animate-ping"></div>
+            <img src="https://scontent.fbhv1-1.fna.fbcdn.net/v/t39.30808-6/899447181_1605364158273023_1750859812721453980_n.jpg?stp=dst-jpg_tt6&cstp=mx1254x1254&ctp=s1254x1254&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=6ee11a&_nc_ohc=oHptXkcvew4Q7kNvwGf-NFK&_nc_oc=Adpb-gJo3ExlCdHnQ_J2Qzurrk3aY7l3Y-oiwPR1AiG6M1pWJ_-mXQiBDa4Y1kW6NBw&_nc_zt=23&_nc_ht=scontent.fbhv1-1.fna&_nc_gid=ouoR_-kGRe83fABIFdM5uA&_nc_ss=7b3a8&oh=00_AQVZblgdevLJDi26kib9unBapUkbtBVYZ_PXXFnit8XiKg&oe=6B1CC186"
+                 onerror="this.onerror=null;this.src='https://placehold.co/200x200/0B0F17/F59E0B?text=HCC';"
+                 alt="Hassan Construction Company Logo"
+                 class="w-20 h-20 rounded-full object-cover aspect-square border-2 border-gold-400 shadow-xl shadow-gold-500/30 bg-obsidian-900">
+        </div>
+        <div class="text-white font-display font-bold tracking-widest text-sm sm:text-base uppercase">HASSAN CONSTRUCTION</div>
+        <div class="text-gold-400 text-xs mt-1 tracking-wider">LAHORE • PAKISTAN</div>
+        <div class="w-44 h-1 bg-slate-800 rounded-full overflow-hidden mt-4">
+            <div id="loaderBar" class="h-full bg-gradient-to-r from-gold-400 to-gold-600 w-0 transition-all duration-500"></div>
+        </div>
+    </div>
+
+    <!-- Top Quick Info Bar -->
+    <div class="bg-obsidian-950 border-b border-white/5 text-xs text-slate-400 py-2 px-3 sm:px-6">
+        <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-2">
+            <div class="flex items-center gap-4 min-w-0">
+                <span class="flex items-center gap-1.5 text-gold-400 font-medium truncate">
+                    <i class="fa-solid fa-location-dot shrink-0"></i>
+                    <span class="truncate" data-en="Lahore, Pakistan (DHA • Bahria • Johar Town • Gulberg)" data-ur="لاہور، پاکستان (ڈی ایچ اے • بحریہ ٹاؤن • جوہر ٹاؤن • گلبرگ)">Lahore, Pakistan (DHA • Bahria • Johar Town • Gulberg)</span>
+                </span>
+                <span class="hidden md:inline-flex items-center gap-1.5 text-slate-400">
+                    <i class="fa-solid fa-users text-gold-500"></i>
+                    <span data-en="3.7K+ Verified Community Followers" data-ur="3.7K+ تصدیق شدہ کمیونٹی فالوورز">3.7K+ Verified Community Followers</span>
+                </span>
+            </div>
+            <div class="flex items-center gap-4 shrink-0" dir="ltr">
+                <a href="tel:+923244631616" class="hover:text-gold-400 transition flex items-center gap-1.5 font-semibold text-slate-200">
+                    <i class="fa-solid fa-phone text-gold-500"></i> +92 324 463 1616
+                </a>
+                <a href="mailto:m.hassan075@yahoo.com" class="hidden sm:flex hover:text-gold-400 transition items-center gap-1.5">
+                    <i class="fa-solid fa-envelope text-gold-500"></i> m.hassan075@yahoo.com
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Sticky Glassmorphic Navigation -->
+    <header class="sticky top-0 z-50 glass-header border-b border-white/10 shadow-2xl">
+        <div class="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-16 sm:h-20 gap-2">
+                <!-- Brand Identity -->
+                <a href="#home" class="flex items-center gap-3 group min-w-0">
+                    <div class="w-11 h-11 sm:w-12 sm:h-12 rounded-full p-0.5 bg-gradient-to-br from-gold-400 to-gold-600 shadow-lg shadow-gold-500/25 shrink-0 group-hover:scale-105 transition-transform duration-300">
+                        <img src="https://scontent.fbhv1-1.fna.fbcdn.net/v/t39.30808-6/899447181_1605364158273023_1750859812721453980_n.jpg?stp=dst-jpg_tt6&cstp=mx1254x1254&ctp=s1254x1254&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=6ee11a&_nc_ohc=oHptXkcvew4Q7kNvwGf-NFK&_nc_oc=Adpb-gJo3ExlCdHnQ_J2Qzurrk3aY7l3Y-oiwPR1AiG6M1pWJ_-mXQiBDa4Y1kW6NBw&_nc_zt=23&_nc_ht=scontent.fbhv1-1.fna&_nc_gid=ouoR_-kGRe83fABIFdM5uA&_nc_ss=7b3a8&oh=00_AQVZblgdevLJDi26kib9unBapUkbtBVYZ_PXXFnit8XiKg&oe=6B1CC186"
+                             onerror="this.onerror=null;this.src='https://placehold.co/120x120/0B0F17/F59E0B?text=HCC';"
+                             alt="Hassan Construction Company Official Logo"
+                             class="w-full h-full rounded-full object-cover aspect-square bg-obsidian-950">
+                    </div>
+                    <div class="min-w-0">
+                        <span class="block font-display font-bold text-white text-xs sm:text-base lg:text-lg tracking-wide truncate" data-en="HASSAN CONSTRUCTION" data-ur="حسن کنسٹرکشن کمپنی">
+                            HASSAN CONSTRUCTION
+                        </span>
+                        <span class="block text-gold-400 text-[10px] sm:text-[11px] font-semibold tracking-widest uppercase truncate" data-en="COMPANY • LAHORE" data-ur="رہائشی و کمرشل تعمیرات لاہور">
+                            COMPANY • LAHORE
+                        </span>
+                    </div>
+                </a>
+
+                <!-- Desktop Navigation Links -->
+                <nav class="hidden lg:flex items-center gap-7 text-sm font-medium text-slate-300 shrink-0">
+                    <a href="#home" class="hover:text-gold-400 transition" data-en="Home" data-ur="ہوم">Home</a>
+                    <a href="#services" class="hover:text-gold-400 transition" data-en="Services" data-ur="تعمیراتی خدمات">Services</a>
+                    <a href="#projects" class="hover:text-gold-400 transition" data-en="Projects" data-ur="مکمل منصوبے">Projects</a>
+                    <a href="#estimator" class="hover:text-gold-400 transition" data-en="Cost Calculator" data-ur="لاگت کا تخمینہ">Cost Calculator</a>
+                    <a href="#process" class="hover:text-gold-400 transition" data-en="Planning Process" data-ur="پانیگ اور مراحل">Planning Process</a>
+                    <a href="#contact" class="hover:text-gold-400 transition" data-en="Contact" data-ur="رابطہ کریں">Contact</a>
+                </nav>
+
+                <!-- Controls: Bilingual Toggle, WhatsApp CTA & Mobile Menu Button -->
+                <div class="flex items-center gap-2 sm:gap-3 shrink-0">
+                    <button id="langToggle" type="button" class="px-3 sm:px-3.5 py-2 rounded-xl bg-obsidian-800 hover:bg-obsidian-850 text-gold-400 border border-gold-500/35 font-semibold text-xs sm:text-sm flex items-center gap-1.5 transition cursor-pointer min-h-[40px]">
+                        <i class="fa-solid fa-language text-base"></i>
+                        <span id="langLabel">اردو</span>
+                    </button>
+
+                    <a href="https://wa.me/923244631616?text=Assalam-o-Alaikum%20Hassan%20Construction%20Company!%20I%20want%20to%20discuss%20a%20construction%20project%20in%20Lahore." target="_blank" class="hidden sm:inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-gradient-to-r from-gold-400 to-gold-600 hover:from-gold-300 hover:to-gold-500 text-obsidian-950 font-bold text-sm shadow-lg shadow-gold-500/20 transition">
+                        <i class="fa-brands fa-whatsapp text-base"></i>
+                        <span data-en="Get Quote" data-ur="تخمینہ لیں">Get Quote</span>
+                    </a>
+
+                    <button id="mobileMenuBtn" type="button" aria-label="Toggle Menu" class="lg:hidden p-2.5 rounded-xl bg-obsidian-800 text-slate-200 hover:text-gold-400 border border-white/10 min-w-[42px] min-h-[42px] flex items-center justify-center cursor-pointer">
+                        <i id="mobileMenuIcon" class="fa-solid fa-bars text-lg"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Slide-Down Drawer -->
+        <div id="mobileMenu" class="hidden lg:hidden bg-obsidian-950/98 border-t border-white/10 px-4 pt-3 pb-6 space-y-1.5 shadow-2xl">
+            <a href="#home" class="mobile-nav-link block px-3.5 py-3 rounded-xl text-slate-200 hover:bg-obsidian-800 hover:text-gold-400 font-medium text-sm" data-en="Home" data-ur="ہوم">Home</a>
+            <a href="#services" class="mobile-nav-link block px-3.5 py-3 rounded-xl text-slate-200 hover:bg-obsidian-800 hover:text-gold-400 font-medium text-sm" data-en="Services" data-ur="تعمیراتی خدمات">Services</a>
+            <a href="#projects" class="mobile-nav-link block px-3.5 py-3 rounded-xl text-slate-200 hover:bg-obsidian-800 hover:text-gold-400 font-medium text-sm" data-en="Projects" data-ur="مکمل منصوبے">Projects</a>
+            <a href="#estimator" class="mobile-nav-link block px-3.5 py-3 rounded-xl text-slate-200 hover:bg-obsidian-800 hover:text-gold-400 font-medium text-sm" data-en="Cost Calculator" data-ur="لاگت کا تخمینہ">Cost Calculator</a>
+            <a href="#process" class="mobile-nav-link block px-3.5 py-3 rounded-xl text-slate-200 hover:bg-obsidian-800 hover:text-gold-400 font-medium text-sm" data-en="Planning Process" data-ur="پانیگ اور مراحل">Planning Process</a>
+            <a href="#contact" class="mobile-nav-link block px-3.5 py-3 rounded-xl text-slate-200 hover:bg-obsidian-800 hover:text-gold-400 font-medium text-sm" data-en="Contact" data-ur="رابطہ کریں">Contact</a>
+            <div class="pt-3 grid grid-cols-2 gap-2.5">
+                <a href="tel:+923244631616" class="py-3 rounded-xl bg-gold-500 text-obsidian-950 font-bold text-xs flex items-center justify-center gap-1.5" dir="ltr">
+                    <i class="fa-solid fa-phone"></i> +92 324 463 1616
+                </a>
+                <a href="https://wa.me/923244631616" target="_blank" class="py-3 rounded-xl bg-emerald-600 text-white font-bold text-xs flex items-center justify-center gap-1.5">
+                    <i class="fa-brands fa-whatsapp text-base"></i> WhatsApp
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section id="home" class="relative min-h-[90vh] flex items-center overflow-hidden blueprint-grid">
+        <!-- Animated Ken Burns Background Image -->
+        <div class="absolute inset-0 overflow-hidden z-0">
+            <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1920&q=80"
+                 onerror="this.src='https://placehold.co/1920x1080/0B0F17/F59E0B?text=Hassan+Construction+Company+Lahore'"
+                 alt="Modern Luxury Residential Architecture in Lahore"
+                 class="w-full h-full object-cover opacity-35 animate-ken-burns">
+            <div class="absolute inset-0 bg-gradient-to-r from-obsidian-950 via-obsidian-900/90 to-obsidian-900/65"></div>
+            <div class="absolute inset-0 bg-gradient-to-t from-obsidian-900 via-transparent to-obsidian-950/70"></div>
+        </div>
+
+        <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 sm:py-24 w-full">
+            <div class="grid lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+                <!-- Left Column: Brand Value Proposition -->
+                <div class="lg:col-span-7">
+                    <div class="reveal-up inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full bg-gold-500/15 border border-gold-500/35 text-gold-300 text-xs sm:text-sm font-semibold mb-6">
+                        <span class="w-2 h-2 rounded-full bg-gold-400 animate-ping"></span>
+                        <span data-en="Residential & Commercial Construction in Lahore" data-ur="لاہور میں رہائشی اور کمرشل تعمیرات کا بااعتماد نام">Residential & Commercial Construction in Lahore</span>
+                    </div>
+
+                    <h1 class="reveal-up delay-100 hero-title font-display font-extrabold text-white mb-6 urdu-heading" data-en="We Turn Your Construction Ideas Into Reality" data-ur="ہم آپ کے تعمیراتی خوابوں کو حقیقت میں بدلتے ہیں">
+                        We Turn Your Construction Ideas Into Reality
+                    </h1>
+
+                    <p class="reveal-up delay-200 text-slate-300 text-base sm:text-lg lg:text-xl leading-relaxed mb-6 max-w-2xl urdu-body" data-en="Through professional architectural planning, structural engineering, and A-grade turnkey execution across Lahore, Pakistan." data-ur="لاہور، پاکستان میں پیشہ ورانہ آرکیٹیکچرل پلاننگ، مضبوط اسٹرکچرل انجینئرنگ اور اعلیٰ معیار کی مکمل تعمیراتی خدمات کے ساتھ۔">
+                        Through professional architectural planning, structural engineering, and A-grade turnkey execution across Lahore, Pakistan.
+                    </p>
+
+                    <!-- Signature Philosophy Quote Banner -->
+                    <div class="reveal-up delay-300 mb-8 p-4 sm:p-5 rounded-2xl bg-obsidian-800/80 border-l-4 border-gold-500 backdrop-blur-md max-w-2xl">
+                        <p class="text-gold-300 font-semibold text-sm sm:text-base italic" data-en="“Ghar ho ya commercial building, har kamyab construction project ki shuruat sahi planning se hoti hai.”" data-ur="”گھر ہو یا کمرشل بلڈنگ، ہر کامیاب کنسٹرکشن پروجیکٹ کی شروعات صحیح پلاننگ سے ہوتی ہے۔“">
+                            “Ghar ho ya commercial building, har kamyab construction project ki shuruat sahi planning se hoti hai.”
+                        </p>
+                        <span class="block text-xs text-slate-400 mt-1.5 font-medium" data-en="— Hassan Construction Company, Lahore" data-ur="— حسن کنسٹرکشن کمپنی، لاہور">— Hassan Construction Company, Lahore</span>
+                    </div>
+
+                    <!-- Primary Action Buttons -->
+                    <div class="reveal-up delay-400 flex flex-col sm:flex-row items-stretch sm:items-center gap-3.5 sm:gap-4">
+                        <a href="#estimator" class="w-full sm:w-auto justify-center px-7 py-4 rounded-xl bg-gradient-to-r from-gold-400 to-gold-600 hover:from-gold-300 hover:to-gold-500 text-obsidian-950 font-bold text-sm sm:text-base shadow-xl shadow-gold-500/25 flex items-center gap-2.5 transition">
+                            <i class="fa-solid fa-calculator"></i>
+                            <span data-en="Calculate Construction Cost" data-ur="تعمیراتی لاگت معلوم کریں">Calculate Construction Cost</span>
+                        </a>
+                        <a href="https://wa.me/923244631616?text=Assalam-o-Alaikum%20Hassan%20Construction!%20I%20would%20like%20to%20book%20a%20free%20planning%20consultation." target="_blank" class="w-full sm:w-auto justify-center px-7 py-4 rounded-xl bg-emerald-600/90 hover:bg-emerald-500 text-white font-bold text-sm sm:text-base shadow-xl flex items-center gap-2.5 transition">
+                            <i class="fa-brands fa-whatsapp text-xl"></i>
+                            <span data-en="WhatsApp: +92 324 463 1616" data-ur="واٹس ایپ: 1616 463 324 92+">WhatsApp: +92 324 463 1616</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Right Column: Floating Architectural Showcase Card -->
+                <div class="lg:col-span-5 reveal-right delay-200">
+                    <div class="relative animate-float">
+                        <div class="rounded-3xl overflow-hidden border border-gold-500/30 shadow-2xl bg-obsidian-850 relative">
+                            <!-- Official Circular Brand Crest -->
+                            <div class="absolute top-4 right-4 z-10 w-14 h-14 sm:w-16 sm:h-16 rounded-full p-0.5 bg-gradient-to-br from-gold-300 via-gold-500 to-gold-700 shadow-2xl shadow-black/80">
+                                <img src="https://scontent.fbhv1-1.fna.fbcdn.net/v/t39.30808-6/899447181_1605364158273023_1750859812721453980_n.jpg?stp=dst-jpg_tt6&cstp=mx1254x1254&ctp=s1254x1254&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=6ee11a&_nc_ohc=oHptXkcvew4Q7kNvwGf-NFK&_nc_oc=Adpb-gJo3ExlCdHnQ_J2Qzurrk3aY7l3Y-oiwPR1AiG6M1pWJ_-mXQiBDa4Y1kW6NBw&_nc_zt=23&_nc_ht=scontent.fbhv1-1.fna&_nc_gid=ouoR_-kGRe83fABIFdM5uA&_nc_ss=7b3a8&oh=00_AQVZblgdevLJDi26kib9unBapUkbtBVYZ_PXXFnit8XiKg&oe=6B1CC186"
+                                     onerror="this.onerror=null;this.src='https://placehold.co/150x150/0B0F17/F59E0B?text=HCC';"
+                                     alt="Hassan Construction Crest"
+                                     class="w-full h-full rounded-full object-cover aspect-square bg-obsidian-950">
+                            </div>
+                            <img src="https://images.unsplash.com/photo-1613490493576-7fde63acd811?auto=format&fit=crop&w=900&q=80"
+                                 onerror="this.src='https://placehold.co/900x700/111724/F59E0B?text=Modern+Villa+Lahore'"
+                                 alt="Modern 1 Kanal Villa Construction in Lahore"
+                                 class="w-full h-64 sm:h-80 object-cover">
+                            <div class="p-6">
+                                <div class="flex items-center justify-between gap-2 mb-3">
+                                    <span class="px-3 py-1 rounded-full bg-gold-500/20 text-gold-400 text-xs font-bold uppercase" data-en="Turnkey & Grey Structure" data-ur="گرے اسٹرکچر اور مکمل فنشنگ">Turnkey & Grey Structure</span>
+                                    <span class="text-xs text-emerald-400 font-semibold flex items-center gap-1">
+                                        <i class="fa-solid fa-circle-check"></i> <span data-en="LDA / DHA Approved" data-ur="ایل ڈی اے / ڈی ایچ اے منظور شدہ">LDA / DHA Approved</span>
+                                    </span>
+                                </div>
+                                <h3 class="text-lg sm:text-xl font-bold text-white mb-2" data-en="Precision Planning. Zero Compromise on Material." data-ur="درست منصوبہ بندی اور بہترین میٹریل کی ضمانت">
+                                    Precision Planning. Zero Compromise on Material.
+                                </h3>
+                                <p class="text-slate-400 text-xs sm:text-sm leading-relaxed mb-4" data-en="From 5 Marla modern homes to 1 Kanal designer villas and multi-story commercial plazas across Lahore." data-ur="لاہور بھر میں 5 مرلہ جدید گھروں سے لے کر 1 کنال ڈیزائنر ولاز اور کمرشل پلازوں کی معیاری تعمیر۔">
+                                    From 5 Marla modern homes to 1 Kanal designer villas and multi-story commercial plazas across Lahore.
+                                </p>
+                                <div class="flex items-center justify-between pt-3 border-t border-white/10 text-xs">
+                                    <span class="text-slate-300 font-medium"><i class="fa-solid fa-location-dot text-gold-400 mr-1"></i> Lahore, Pakistan</span>
+                                    <a href="#projects" class="text-gold-400 font-bold hover:underline" data-en="View Portfolio →" data-ur="پروجیکٹس دیکھیں ←">View Portfolio →</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Animated Trust Metrics Strip -->
+            <div class="grid grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6 mt-14 sm:mt-20 pt-8 border-t border-white/10">
+                <div class="glass-card p-5 rounded-2xl reveal-up">
+                    <div class="text-2xl sm:text-4xl font-display font-extrabold text-gold-400">
+                        <span class="counter" data-target="150">0</span>+
+                    </div>
+                    <div class="text-xs sm:text-sm text-slate-300 mt-1" data-en="Projects Planned & Built" data-ur="مکمل شدہ رہائشی و کمرشل پروجیکٹس">Projects Planned & Built</div>
+                </div>
+                <div class="glass-card p-5 rounded-2xl reveal-up delay-100">
+                    <div class="text-2xl sm:text-4xl font-display font-extrabold text-gold-400">
+                        <span class="counter" data-target="3700">0</span>+
+                    </div>
+                    <div class="text-xs sm:text-sm text-slate-300 mt-1" data-en="Trusted Community Followers" data-ur="بااعتماد کمیونٹی فالوورز">Trusted Community Followers</div>
+                </div>
+                <div class="glass-card p-5 rounded-2xl reveal-up delay-200">
+                    <div class="text-2xl sm:text-4xl font-display font-extrabold text-gold-400">
+                        <span class="counter" data-target="12">0</span>+
+                    </div>
+                    <div class="text-xs sm:text-sm text-slate-300 mt-1" data-en="Years Engineering Excellence" data-ur="سالہ تعمیراتی تجربہ">Years Engineering Excellence</div>
+                </div>
+                <div class="glass-card p-5 rounded-2xl reveal-up delay-300">
+                    <div class="text-2xl sm:text-4xl font-display font-extrabold text-gold-400">
+                        <span class="counter" data-target="100">0</span>%
+                    </div>
+                    <div class="text-xs sm:text-sm text-slate-300 mt-1" data-en="Transparent BOQ & Quality" data-ur="شفاف لاگت اور معیاری میٹریل">Transparent BOQ & Quality</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SERVICES SECTION -->
+    <section id="services" class="py-20 bg-obsidian-950 relative border-t border-white/5">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-14 reveal-up">
+                <span class="text-gold-400 font-bold text-xs sm:text-sm uppercase tracking-widest" data-en="What We Build" data-ur="ہماری خدمات">What We Build</span>
+                <h2 class="section-title font-display font-extrabold text-white mt-2 mb-4 urdu-heading" data-en="Complete Residential & Commercial Construction Services" data-ur="مکمل رہائشی اور کمرشل تعمیراتی خدمات">
+                    Complete Residential & Commercial Construction Services
+                </h2>
+                <p class="text-slate-400 text-sm sm:text-base" data-en="Whether building a family residence or a high-yield commercial plaza in Lahore, we deliver end-to-end architectural and engineering precision." data-ur="چاہے آپ لاہور میں اپنا ذاتی گھر بنا رہے ہوں یا کمرشل پلازہ، ہم نقشہ نویسی سے لے کر مکمل فنشنگ تک ہر سہولت فراہم کرتے ہیں۔">
+                    Whether building a family residence or a high-yield commercial plaza in Lahore, we deliver end-to-end architectural and engineering precision.
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8">
+                <!-- Service 1 -->
+                <div class="glass-card p-7 rounded-3xl reveal-up">
+                    <div class="w-13 h-13 w-12 h-12 rounded-2xl bg-gold-500/15 border border-gold-500/30 text-gold-400 flex items-center justify-center text-xl mb-5">
+                        <i class="fa-solid fa-house-chimney"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-2.5" data-en="Residential Villas & Houses" data-ur="رہائشی کوٹھیاں اور جدید گھر">Residential Villas & Houses</h3>
+                    <p class="text-slate-400 text-sm leading-relaxed mb-5" data-en="Custom 3 Marla, 5 Marla, 10 Marla, and 1 Kanal modern homes built with earthquake-resistant foundations and luxury interior finishes." data-ur="3 مرلہ، 5 مرلہ، 10 مرلہ اور 1 کنال کے جدید گھروں کی مضبوط بنیادوں اور پرتعیش فنشنگ کے ساتھ تعمیر۔">
+                        Custom 3 Marla, 5 Marla, 10 Marla, and 1 Kanal modern homes built with earthquake-resistant foundations and luxury interior finishes.
+                    </p>
+                    <ul class="space-y-2 text-xs text-slate-300">
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-check text-gold-400"></i> <span data-en="Turnkey & With-Material Contracts" data-ur="مکمل ود میٹریل اور لیبر کنٹریکٹ">Turnkey & With-Material Contracts</span></li>
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-check text-gold-400"></i> <span data-en="A+ Branded Steel, Cement & Bricks" data-ur="اے پلس برانڈڈ سریا، سیمنٹ اور اینٹیں">A+ Branded Steel, Cement & Bricks</span></li>
+                    </ul>
+                </div>
+
+                <!-- Service 2 -->
+                <div class="glass-card p-7 rounded-3xl reveal-up delay-100">
+                    <div class="w-12 h-12 rounded-2xl bg-gold-500/15 border border-gold-500/30 text-gold-400 flex items-center justify-center text-xl mb-5">
+                        <i class="fa-solid fa-building"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-2.5" data-en="Commercial Plazas & Offices" data-ur="کمرشل پلازے اور دفاتر">Commercial Plazas & Offices</h3>
+                    <p class="text-slate-400 text-sm leading-relaxed mb-5" data-en="Multi-story commercial buildings, retail showrooms, corporate offices, and warehouses engineered for maximum rental ROI." data-ur="کمرشل مارکیٹس، شورومز، کارپوریٹ دفاتر اور ملٹی اسٹوری پلازوں کی جدید انجینئرنگ کے مطابق تعمیر۔">
+                        Multi-story commercial buildings, retail showrooms, corporate offices, and warehouses engineered for maximum rental ROI.
+                    </p>
+                    <ul class="space-y-2 text-xs text-slate-300">
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-check text-gold-400"></i> <span data-en="Basement & Frame Structure Experts" data-ur="بیسمنٹ اور فریم اسٹرکچر کے ماہرین">Basement & Frame Structure Experts</span></li>
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-check text-gold-400"></i> <span data-en="Fire Safety & MEP Integration" data-ur="مکمل الیکٹریکل اور پلمبنگ سسٹم">Fire Safety & MEP Integration</span></li>
+                    </ul>
+                </div>
+
+                <!-- Service 3 -->
+                <div class="glass-card p-7 rounded-3xl reveal-up delay-200">
+                    <div class="w-12 h-12 rounded-2xl bg-gold-500/15 border border-gold-500/30 text-gold-400 flex items-center justify-center text-xl mb-5">
+                        <i class="fa-solid fa-compass-drafting"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-2.5" data-en="Architectural Planning & 3D Design" data-ur="آرکیٹیکچرل پلاننگ اور تھری ڈی ڈیزائن">Architectural Planning & 3D Design</h3>
+                    <p class="text-slate-400 text-sm leading-relaxed mb-5" data-en="Smart space optimization, 2D working drawings, structural calculations, photorealistic 3D elevations, and authority approvals." data-ur="بہترین نقشہ جات، اسٹرکچرل ڈرائنگز، تھری ڈی ایلیویشن اور متعلقہ اداروں سے نقشے کی منظوری۔">
+                        Smart space optimization, 2D working drawings, structural calculations, photorealistic 3D elevations, and authority approvals.
+                    </p>
+                    <ul class="space-y-2 text-xs text-slate-300">
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-check text-gold-400"></i> <span data-en="Vastu & Ventilation Optimized Layouts" data-ur="ہوادار اور کشادہ فلور پلانز">Vastu & Ventilation Optimized Layouts</span></li>
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-check text-gold-400"></i> <span data-en="Detailed Cost Estimation (BOQ)" data-ur="لاگت کا مکمل اور شفاف تخمینہ">Detailed Cost Estimation (BOQ)</span></li>
+                    </ul>
+                </div>
+
+                <!-- Service 4 -->
+                <div class="glass-card p-7 rounded-3xl reveal-up">
+                    <div class="w-12 h-12 rounded-2xl bg-gold-500/15 border border-gold-500/30 text-gold-400 flex items-center justify-center text-xl mb-5">
+                        <i class="fa-solid fa-trowel-bricks"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-2.5" data-en="Grey Structure Execution" data-ur="مضبوط گرے اسٹرکچر کی تعمیر">Grey Structure Execution</h3>
+                    <p class="text-slate-400 text-sm leading-relaxed mb-5" data-en="Precision excavation, termite proofing, DPC waterproofing, RCC slab pouring, and laser-leveled brickwork." data-ur="کھدائی، دیمک سے بچاؤ، واٹر پروفنگ، مضبوط لینٹر اور لیزر لیول چنائی کا معیاری کام۔">
+                        Precision excavation, termite proofing, DPC waterproofing, RCC slab pouring, and laser-leveled brickwork.
+                    </p>
+                    <ul class="space-y-2 text-xs text-slate-300">
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-check text-gold-400"></i> <span data-en="Grade-60 Deformed Steel Bars" data-ur="گریڈ 60 معیاری سریا">Grade-60 Deformed Steel Bars</span></li>
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-check text-gold-400"></i> <span data-en="Daily Engineer Site Supervision" data-ur="روزانہ انجینئر کی نگرانی">Daily Engineer Site Supervision</span></li>
+                    </ul>
+                </div>
+
+                <!-- Service 5 -->
+                <div class="glass-card p-7 rounded-3xl reveal-up delay-100">
+                    <div class="w-12 h-12 rounded-2xl bg-gold-500/15 border border-gold-500/30 text-gold-400 flex items-center justify-center text-xl mb-5">
+                        <i class="fa-solid fa-paint-roller"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-2.5" data-en="Luxury Finishing & Renovation" data-ur="لگژری فنشنگ اور تزئین و آرائش">Luxury Finishing & Renovation</h3>
+                    <p class="text-slate-400 text-sm leading-relaxed mb-5" data-en="Imported porcelain tiles, solid ash/teak woodwork, modular kitchens, false ceilings, and complete home remodeling." data-ur="امپورٹڈ ٹائلز، سالڈ لکڑی کا کام، ماڈیولر کچن، فال سیلنگ اور پرانے گھروں کی جدید رینویشن۔">
+                        Imported porcelain tiles, solid ash/teak woodwork, modular kitchens, false ceilings, and complete home remodeling.
+                    </p>
+                    <ul class="space-y-2 text-xs text-slate-300">
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-check text-gold-400"></i> <span data-en="Custom Interior 3D Visualization" data-ur="انٹیریئر تھری ڈی ڈیزائننگ">Custom Interior 3D Visualization</span></li>
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-check text-gold-400"></i> <span data-en="On-Schedule Key Handover" data-ur="مقررہ وقت پر چابی کی حوالگی">On-Schedule Key Handover</span></li>
+                    </ul>
+                </div>
+
+                <!-- Service 6 -->
+                <div class="glass-card p-7 rounded-3xl reveal-up delay-200">
+                    <div class="w-12 h-12 rounded-2xl bg-gold-500/15 border border-gold-500/30 text-gold-400 flex items-center justify-center text-xl mb-5">
+                        <i class="fa-solid fa-globe"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-2.5" data-en="Overseas Pakistani Project Care" data-ur="اوورسیز پاکستانیوں کے لیے خصوصی سروس">Overseas Pakistani Project Care</h3>
+                    <p class="text-slate-400 text-sm leading-relaxed mb-5" data-en="Build your dream house in Lahore while living abroad with weekly drone/WhatsApp video reports and milestone-based payments." data-ur="بیرون ملک مقیم پاکستانیوں کے لیے ہفتہ وار ویڈیو اپڈیٹس اور مرحلہ وار ادائیگی کے ساتھ لاہور میں گھر کی تعمیر۔">
+                        Build your dream house in Lahore while living abroad with weekly drone/WhatsApp video reports and milestone-based payments.
+                    </p>
+                    <ul class="space-y-2 text-xs text-slate-300">
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-check text-gold-400"></i> <span data-en="Live WhatsApp Video Site Inspections" data-ur="لائیو واٹس ایپ ویڈیو سائٹ وزٹ">Live WhatsApp Video Site Inspections</span></li>
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-check text-gold-400"></i> <span data-en="100% Material Receipts & Transparency" data-ur="میٹریل کی رسیدیں اور مکمل شفافیت">100% Material Receipts & Transparency</span></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FILTERABLE PROJECT PORTFOLIO -->
+    <section id="projects" class="py-20 bg-obsidian-900 blueprint-grid border-t border-white/5">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12 reveal-up">
+                <div>
+                    <span class="text-gold-400 font-bold text-xs sm:text-sm uppercase tracking-widest" data-en="Featured Lahore Portfolio" data-ur="ہمارے نمایاں منصوبے">Featured Lahore Portfolio</span>
+                    <h2 class="section-title font-display font-extrabold text-white mt-2 urdu-heading" data-en="Crafted Landmarks Across Lahore" data-ur="لاہور بھر میں تعمیر شدہ شاہکار پروجیکٹس">
+                        Crafted Landmarks Across Lahore
+                    </h2>
+                </div>
+
+                <!-- Category Filter Buttons -->
+                <div class="flex gap-2 overflow-x-auto no-scrollbar pb-1">
+                    <button type="button" data-filter="all" class="filter-btn active shrink-0 px-4 py-2.5 rounded-xl bg-gold-500 text-obsidian-950 font-bold text-xs sm:text-sm transition cursor-pointer" data-en="All Projects" data-ur="تمام پروجیکٹس">All Projects</button>
+                    <button type="button" data-filter="residential" class="filter-btn shrink-0 px-4 py-2.5 rounded-xl bg-obsidian-800 text-slate-300 hover:text-white border border-white/10 font-semibold text-xs sm:text-sm transition cursor-pointer" data-en="Residential" data-ur="رہائشی گھر">Residential</button>
+                    <button type="button" data-filter="commercial" class="filter-btn shrink-0 px-4 py-2.5 rounded-xl bg-obsidian-800 text-slate-300 hover:text-white border border-white/10 font-semibold text-xs sm:text-sm transition cursor-pointer" data-en="Commercial" data-ur="کمرشل بلڈنگز">Commercial</button>
+                    <button type="button" data-filter="grey" class="filter-btn shrink-0 px-4 py-2.5 rounded-xl bg-obsidian-800 text-slate-300 hover:text-white border border-white/10 font-semibold text-xs sm:text-sm transition cursor-pointer" data-en="Grey Structure" data-ur="گرے اسٹرکچر">Grey Structure</button>
+                </div>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-7">
+                <!-- Project 1 -->
+                <div class="project-card glass-card rounded-3xl overflow-hidden flex flex-col reveal-scale" data-category="residential">
+                    <div class="relative h-60 overflow-hidden group">
+                        <img src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=800&q=80"
+                             onerror="this.src='https://placehold.co/800x600/111724/F59E0B?text=1+Kanal+Modern+Villa'"
+                             alt="1 Kanal Modern Designer Villa DHA Lahore"
+                             class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700">
+                        <div class="absolute top-3 left-3 px-3 py-1 rounded-lg bg-obsidian-950/85 backdrop-blur-md text-gold-400 text-xs font-bold border border-gold-500/30" data-en="Residential • Turnkey" data-ur="رہائشی • مکمل فنشنگ">Residential • Turnkey</div>
+                    </div>
+                    <div class="p-6 flex-1 flex flex-col">
+                        <div class="text-xs text-gold-400 font-semibold mb-1.5"><i class="fa-solid fa-location-dot mr-1"></i> DHA Phase 6, Lahore</div>
+                        <h3 class="text-lg font-bold text-white mb-2" data-en="1 Kanal Contemporary Designer Villa" data-ur="1 کنال جدید ڈیزائنر ولا ڈی ایچ اے لاہور">1 Kanal Contemporary Designer Villa</h3>
+                        <p class="text-slate-400 text-xs sm:text-sm leading-relaxed mb-5 flex-1" data-en="Double-height lobby, 5 master suites, imported travertine facade, and smart home automation completed in 11 months." data-ur="ڈبل ہائٹ لابی، 5 ماسٹر بیڈرومز، امپورٹڈ فرنٹ ایلیویشن اور جدید انٹیریئر کے ساتھ 11 ماہ میں مکمل۔">
+                            Double-height lobby, 5 master suites, imported travertine facade, and smart home automation completed in 11 months.
+                        </p>
+                        <button type="button" data-project="1 Kanal Contemporary Designer Villa (DHA Lahore)" class="project-inquire-btn w-full py-3 rounded-xl bg-obsidian-800 hover:bg-gold-500 text-gold-400 hover:text-obsidian-950 border border-gold-500/30 font-bold text-xs sm:text-sm flex items-center justify-center gap-2 transition cursor-pointer">
+                            <i class="fa-brands fa-whatsapp text-base"></i>
+                            <span data-en="Build Similar House" data-ur="ایسا گھر بنوائیں">Build Similar House</span>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="project-card glass-card rounded-3xl overflow-hidden flex flex-col reveal-scale delay-100" data-category="commercial">
+                    <div class="relative h-60 overflow-hidden group">
+                        <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=800&q=80"
+                             onerror="this.src='https://placehold.co/800x600/111724/F59E0B?text=Commercial+Plaza+Lahore'"
+                             alt="Commercial Plaza Construction Johar Town Lahore"
+                             class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700">
+                        <div class="absolute top-3 left-3 px-3 py-1 rounded-lg bg-obsidian-950/85 backdrop-blur-md text-gold-400 text-xs font-bold border border-gold-500/30" data-en="Commercial Plaza" data-ur="کمرشل پلازہ">Commercial Plaza</div>
+                    </div>
+                    <div class="p-6 flex-1 flex flex-col">
+                        <div class="text-xs text-gold-400 font-semibold mb-1.5"><i class="fa-solid fa-location-dot mr-1"></i> Main Boulevard, Johar Town, Lahore</div>
+                        <h3 class="text-lg font-bold text-white mb-2" data-en="Basement + 4 Story Commercial Hub" data-ur="بیسمنٹ + 4 منزلہ کمرشل پلازہ جوہر ٹاؤن">Basement + 4 Story Commercial Hub</h3>
+                        <p class="text-slate-400 text-xs sm:text-sm leading-relaxed mb-5 flex-1" data-en="Reinforced RCC frame structure with glass curtain wall elevation, elevator shaft, and dedicated basement parking." data-ur="مضبوط آر سی سی فریم اسٹرکچر، شیشے کا جدید فرنٹ ایلیویشن، لفٹ اور بیسمنٹ پارکنگ کے ساتھ مکمل۔">
+                            Reinforced RCC frame structure with glass curtain wall elevation, elevator shaft, and dedicated basement parking.
+                        </p>
+                        <button type="button" data-project="Commercial Plaza Construction (Johar Town Lahore)" class="project-inquire-btn w-full py-3 rounded-xl bg-obsidian-800 hover:bg-gold-500 text-gold-400 hover:text-obsidian-950 border border-gold-500/30 font-bold text-xs sm:text-sm flex items-center justify-center gap-2 transition cursor-pointer">
+                            <i class="fa-brands fa-whatsapp text-base"></i>
+                            <span data-en="Discuss Commercial Project" data-ur="کمرشل پروجیکٹ کی تفصیل لیں">Discuss Commercial Project</span>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="project-card glass-card rounded-3xl overflow-hidden flex flex-col reveal-scale delay-200" data-category="residential">
+                    <div class="relative h-60 overflow-hidden group">
+                        <img src="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=800&q=80"
+                             onerror="this.src='https://placehold.co/800x600/111724/F59E0B?text=10+Marla+House+Bahria+Town'"
+                             alt="10 Marla Luxury House Bahria Town Lahore"
+                             class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700">
+                        <div class="absolute top-3 left-3 px-3 py-1 rounded-lg bg-obsidian-950/85 backdrop-blur-md text-gold-400 text-xs font-bold border border-gold-500/30" data-en="Residential • 10 Marla" data-ur="رہائشی • 10 مرلہ">Residential • 10 Marla</div>
+                    </div>
+                    <div class="p-6 flex-1 flex flex-col">
+                        <div class="text-xs text-gold-400 font-semibold mb-1.5"><i class="fa-solid fa-location-dot mr-1"></i> Bahria Town, Lahore</div>
+                        <h3 class="text-lg font-bold text-white mb-2" data-en="10 Marla Spanish-Modern Family Residence" data-ur="10 مرلہ جدید فیملی ہاؤس بحریہ ٹاؤن لاہور">10 Marla Spanish-Modern Family Residence</h3>
+                        <p class="text-slate-400 text-xs sm:text-sm leading-relaxed mb-5 flex-1" data-en="Complete architectural planning, grey structure, and turnkey interior woodwork delivered on time for an overseas family." data-ur="اوورسیز فیملی کے لیے مکمل آرکیٹیکچرل پلاننگ، گرے اسٹرکچر اور لکڑی کے معیاری کام کے ساتھ بروقت تکمیل۔">
+                            Complete architectural planning, grey structure, and turnkey interior woodwork delivered on time for an overseas family.
+                        </p>
+                        <button type="button" data-project="10 Marla Luxury House (Bahria Town Lahore)" class="project-inquire-btn w-full py-3 rounded-xl bg-obsidian-800 hover:bg-gold-500 text-gold-400 hover:text-obsidian-950 border border-gold-500/30 font-bold text-xs sm:text-sm flex items-center justify-center gap-2 transition cursor-pointer">
+                            <i class="fa-brands fa-whatsapp text-base"></i>
+                            <span data-en="Get 10 Marla Rates" data-ur="10 مرلہ گھر کے ریٹس معلوم کریں">Get 10 Marla Rates</span>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Project 4 -->
+                <div class="project-card glass-card rounded-3xl overflow-hidden flex flex-col reveal-scale" data-category="grey">
+                    <div class="relative h-60 overflow-hidden group">
+                        <img src="https://images.unsplash.com/photo-1541888946425-d81bb19240f5?auto=format&fit=crop&w=800&q=80"
+                             onerror="this.src='https://placehold.co/800x600/111724/F59E0B?text=Grey+Structure+Lahore'"
+                             alt="RCC Grey Structure Construction Lahore"
+                             class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700">
+                        <div class="absolute top-3 left-3 px-3 py-1 rounded-lg bg-obsidian-950/85 backdrop-blur-md text-gold-400 text-xs font-bold border border-gold-500/30" data-en="Grey Structure" data-ur="گرے اسٹرکچر">Grey Structure</div>
+                    </div>
+                    <div class="p-6 flex-1 flex flex-col">
+                        <div class="text-xs text-gold-400 font-semibold mb-1.5"><i class="fa-solid fa-location-dot mr-1"></i> Lake City, Raiwind Road, Lahore</div>
+                        <h3 class="text-lg font-bold text-white mb-2" data-en="10 Marla A+ Grade Grey Structure" data-ur="10 مرلہ اے پلس گریڈ گرے اسٹرکچر لیک سٹی">10 Marla A+ Grade Grey Structure</h3>
+                        <p class="text-slate-400 text-xs sm:text-sm leading-relaxed mb-5 flex-1" data-en="Engineered with 60-grade steel, Bestway/DG cement, and first-class awal bricks under strict structural supervision." data-ur="60 گریڈ سریا، بہترین سیمنٹ اور اول اینٹوں کے ساتھ ماہر انجینئرز کی زیر نگرانی مضبوط تعمیر۔">
+                            Engineered with 60-grade steel, Bestway/DG cement, and first-class awal bricks under strict structural supervision.
+                        </p>
+                        <button type="button" data-project="Grey Structure Construction (Lake City Lahore)" class="project-inquire-btn w-full py-3 rounded-xl bg-obsidian-800 hover:bg-gold-500 text-gold-400 hover:text-obsidian-950 border border-gold-500/30 font-bold text-xs sm:text-sm flex items-center justify-center gap-2 transition cursor-pointer">
+                            <i class="fa-brands fa-whatsapp text-base"></i>
+                            <span data-en="Ask Grey Structure Rate" data-ur="گرے اسٹرکچر ریٹ پوچھیں">Ask Grey Structure Rate</span>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Project 5 -->
+                <div class="project-card glass-card rounded-3xl overflow-hidden flex flex-col reveal-scale delay-100" data-category="residential">
+                    <div class="relative h-60 overflow-hidden group">
+                        <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=800&q=80"
+                             onerror="this.src='https://placehold.co/800x600/111724/F59E0B?text=5+Marla+Modern+Home'"
+                             alt="5 Marla Modern House Wapda Town Lahore"
+                             class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700">
+                        <div class="absolute top-3 left-3 px-3 py-1 rounded-lg bg-obsidian-950/85 backdrop-blur-md text-gold-400 text-xs font-bold border border-gold-500/30" data-en="Residential • 5 Marla" data-ur="رہائشی • 5 مرلہ">Residential • 5 Marla</div>
+                    </div>
+                    <div class="p-6 flex-1 flex flex-col">
+                        <div class="text-xs text-gold-400 font-semibold mb-1.5"><i class="fa-solid fa-location-dot mr-1"></i> Wapda Town / Etihad Town, Lahore</div>
+                        <h3 class="text-lg font-bold text-white mb-2" data-en="5 Marla Smart Double-Unit Home" data-ur="5 مرلہ سمارٹ ڈبل یونٹ ماڈرن گھر">5 Marla Smart Double-Unit Home</h3>
+                        <p class="text-slate-400 text-xs sm:text-sm leading-relaxed mb-5 flex-1" data-en="Space-maximizing 4-bedroom layout with rooftop terrace, stylish media walls, and energy-efficient LED lighting." data-ur="4 بیڈرومز، روف ٹاپ ٹیرس، جدید میڈیا والز اور کشادہ کچن کے ساتھ بہترین پلاننگ کا شاہکار۔">
+                            Space-maximizing 4-bedroom layout with rooftop terrace, stylish media walls, and energy-efficient LED lighting.
+                        </p>
+                        <button type="button" data-project="5 Marla Smart Modern House (Lahore)" class="project-inquire-btn w-full py-3 rounded-xl bg-obsidian-800 hover:bg-gold-500 text-gold-400 hover:text-obsidian-950 border border-gold-500/30 font-bold text-xs sm:text-sm flex items-center justify-center gap-2 transition cursor-pointer">
+                            <i class="fa-brands fa-whatsapp text-base"></i>
+                            <span data-en="Get 5 Marla Package" data-ur="5 مرلہ پیکج معلوم کریں">Get 5 Marla Package</span>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Project 6 -->
+                <div class="project-card glass-card rounded-3xl overflow-hidden flex flex-col reveal-scale delay-200" data-category="commercial grey">
+                    <div class="relative h-60 overflow-hidden group">
+                        <img src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=800&q=80"
+                             onerror="this.src='https://placehold.co/800x600/111724/F59E0B?text=Architectural+Planning'"
+                             alt="Architectural Planning and Corporate Building Gulberg Lahore"
+                             class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700">
+                        <div class="absolute top-3 left-3 px-3 py-1 rounded-lg bg-obsidian-950/85 backdrop-blur-md text-gold-400 text-xs font-bold border border-gold-500/30" data-en="Planning & Commercial" data-ur="پلاننگ اور کمرشل">Planning & Commercial</div>
+                    </div>
+                    <div class="p-6 flex-1 flex flex-col">
+                        <div class="text-xs text-gold-400 font-semibold mb-1.5"><i class="fa-solid fa-location-dot mr-1"></i> Gulberg III, Lahore</div>
+                        <h3 class="text-lg font-bold text-white mb-2" data-en="Corporate Office & Retail Complex" data-ur="کارپوریٹ آفس اور ریٹیل کمپلیکس گلبرگ">Corporate Office & Retail Complex</h3>
+                        <p class="text-slate-400 text-xs sm:text-sm leading-relaxed mb-5 flex-1" data-en="Complete architectural blueprint, structural load engineering, and fast-track commercial construction in central Lahore." data-ur="مکمل آرکیٹیکچرل بلیو پرنٹ، اسٹرکچرل انجینئرنگ اور وسطی لاہور میں تیز رفتار کمرشل تعمیر۔">
+                            Complete architectural blueprint, structural load engineering, and fast-track commercial construction in central Lahore.
+                        </p>
+                        <button type="button" data-project="Corporate Office & Retail Complex (Gulberg Lahore)" class="project-inquire-btn w-full py-3 rounded-xl bg-obsidian-800 hover:bg-gold-500 text-gold-400 hover:text-obsidian-950 border border-gold-500/30 font-bold text-xs sm:text-sm flex items-center justify-center gap-2 transition cursor-pointer">
+                            <i class="fa-brands fa-whatsapp text-base"></i>
+                            <span data-en="Book Planning Consultation" data-ur="پلاننگ مشاورت بک کریں">Book Planning Consultation</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- INTERACTIVE LAHORE CONSTRUCTION COST ESTIMATOR -->
+    <section id="estimator" class="py-20 bg-obsidian-950 border-t border-white/5 relative overflow-hidden">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="text-center max-w-3xl mx-auto mb-12 reveal-up">
+                <span class="text-gold-400 font-bold text-xs sm:text-sm uppercase tracking-widest" data-en="Smart Planning Tool" data-ur="اسمارٹ پلاننگ کیلکولیٹر">Smart Planning Tool</span>
+                <h2 class="section-title font-display font-extrabold text-white mt-2 mb-3 urdu-heading" data-en="Lahore Construction Cost Estimator" data-ur="لاہور تعمیراتی لاگت کا فوری تخمینہ">
+                    Lahore Construction Cost Estimator
+                </h2>
+                <p class="text-slate-400 text-sm sm:text-base" data-en="Select your plot size, covered area, and construction package to get an instant ballpark estimate in PKR." data-ur="اپنے پلاٹ کا سائز، کورڈ ایریا اور تعمیراتی پیکج منتخب کریں اور فوری تخمینہ حاصل کریں۔">
+                    Select your plot size, covered area, and construction package to get an instant ballpark estimate in PKR.
+                </p>
+            </div>
+
+            <div class="glass-card rounded-3xl p-6 sm:p-10 border border-gold-500/25 shadow-2xl reveal-up">
+                <div class="grid lg:grid-cols-12 gap-8 items-center">
+                    <!-- Left Controls -->
+                    <div class="lg:col-span-7 space-y-6">
+                        <!-- Plot Size Selector -->
+                        <div>
+                            <label class="block text-xs sm:text-sm font-bold text-slate-200 mb-3" data-en="1. Select Plot / Building Size" data-ur="1. پلاٹ یا بلڈنگ کا سائز منتخب کریں">1. Select Plot / Building Size</label>
+                            <div class="grid grid-cols-2 sm:grid-cols-5 gap-2.5">
+                                <button type="button" data-sqft="1350" data-label="3 Marla" class="size-pill py-3 px-2 rounded-xl bg-obsidian-800 border border-white/10 text-slate-300 text-xs sm:text-sm font-bold transition cursor-pointer">3 Marla</button>
+                                <button type="button" data-sqft="2025" data-label="5 Marla" class="size-pill active py-3 px-2 rounded-xl bg-gold-500 text-obsidian-950 text-xs sm:text-sm font-bold transition cursor-pointer">5 Marla</button>
+                                <button type="button" data-sqft="3600" data-label="10 Marla" class="size-pill py-3 px-2 rounded-xl bg-obsidian-800 border border-white/10 text-slate-300 text-xs sm:text-sm font-bold transition cursor-pointer">10 Marla</button>
+                                <button type="button" data-sqft="6200" data-label="1 Kanal" class="size-pill py-3 px-2 rounded-xl bg-obsidian-800 border border-white/10 text-slate-300 text-xs sm:text-sm font-bold transition cursor-pointer">1 Kanal</button>
+                                <button type="button" data-sqft="8500" data-label="Commercial" class="size-pill col-span-2 sm:col-span-1 py-3 px-2 rounded-xl bg-obsidian-800 border border-white/10 text-slate-300 text-xs sm:text-sm font-bold transition cursor-pointer">Commercial</button>
+                            </div>
+                        </div>
+
+                        <!-- Covered Area Slider -->
+                        <div>
+                            <div class="flex items-center justify-between mb-2">
+                                <label for="sqftRange" class="text-xs sm:text-sm font-bold text-slate-200" data-en="2. Total Covered Area (Sq. Ft)" data-ur="2. کل کورڈ ایریا (مربع فٹ)">2. Total Covered Area (Sq. Ft)</label>
+                                <span class="px-3 py-1 rounded-lg bg-gold-500/15 text-gold-400 font-display font-bold text-sm" dir="ltr"><span id="sqftDisplay">2,025</span> sq.ft</span>
+                            </div>
+                            <input type="range" id="sqftRange" min="1000" max="15000" step="25" value="2025" class="w-full cursor-pointer">
+                            <div class="flex justify-between text-[11px] text-slate-500 mt-1.5" dir="ltr">
+                                <span>1,000 sq.ft</span>
+                                <span>7,500 sq.ft</span>
+                                <span>15,000 sq.ft</span>
+                            </div>
+                        </div>
+
+                        <!-- Construction Package -->
+                        <div>
+                            <label class="block text-xs sm:text-sm font-bold text-slate-200 mb-3" data-en="3. Construction Package" data-ur="3. تعمیراتی پیکج منتخب کریں">3. Construction Package</label>
+                            <div class="grid sm:grid-cols-3 gap-3">
+                                <button type="button" data-rate="2850" data-pkg="Grey Structure (A+)" class="pkg-pill py-3.5 px-3 rounded-xl bg-obsidian-800 border border-white/10 text-left transition cursor-pointer">
+                                    <div class="font-bold text-white text-xs sm:text-sm" data-en="Grey Structure" data-ur="گرے اسٹرکچر">Grey Structure</div>
+                                    <div class="text-[11px] text-slate-400 mt-0.5" dir="ltr">~PKR 2,850 / sq.ft</div>
+                                </button>
+                                <button type="button" data-rate="5400" data-pkg="Turnkey A-Class" class="pkg-pill active py-3.5 px-3 rounded-xl bg-gold-500/20 border-2 border-gold-500 text-left transition cursor-pointer">
+                                    <div class="font-bold text-gold-400 text-xs sm:text-sm" data-en="Turnkey A-Class" data-ur="مکمل اے کلاس فنشنگ">Turnkey A-Class</div>
+                                    <div class="text-[11px] text-slate-300 mt-0.5" dir="ltr">~PKR 5,400 / sq.ft</div>
+                                </button>
+                                <button type="button" data-rate="6800" data-pkg="Luxury Designer" class="pkg-pill py-3.5 px-3 rounded-xl bg-obsidian-800 border border-white/10 text-left transition cursor-pointer">
+                                    <div class="font-bold text-white text-xs sm:text-sm" data-en="Luxury Designer" data-ur="لگژری ڈیزائنر پیکج">Luxury Designer</div>
+                                    <div class="text-[11px] text-slate-400 mt-0.5" dir="ltr">~PKR 6,800 / sq.ft</div>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Right Result Panel -->
+                    <div class="lg:col-span-5 bg-obsidian-900/90 border border-gold-500/30 rounded-3xl p-6 sm:p-8 text-center">
+                        <span class="inline-block px-3 py-1 rounded-full bg-gold-500/15 text-gold-400 text-xs font-bold uppercase mb-3" data-en="Estimated Project Budget" data-ur="متوقع تعمیراتی بجٹ">Estimated Project Budget</span>
+                        <div class="text-3xl sm:text-4xl font-display font-extrabold text-white mb-1" dir="ltr">
+                            PKR <span id="estTotalDisplay">10.94</span> <span id="estUnitDisplay" class="text-gold-400">Million</span>
+                        </div>
+                        <div class="text-xs text-slate-400 mb-6" dir="ltr">
+                            (<span id="estExactPkr">10,935,000</span> PKR • <span id="estPkgLabel">Turnkey A-Class</span>)
+                        </div>
+
+                        <div class="space-y-2.5 text-left text-xs text-slate-300 bg-obsidian-850 p-4 rounded-2xl border border-white/5 mb-6">
+                            <div class="flex justify-between">
+                                <span data-en="Selected Category:" data-ur="منتخب سائز:">Selected Category:</span>
+                                <span id="estSizeLabel" class="font-bold text-white">5 Marla</span>
+                            </div>
+                            <div class="flex justify-between">
+                                <span data-en="Covered Area:" data-ur="کورڈ ایریا:">Covered Area:</span>
+                                <span class="font-bold text-white" dir="ltr"><span id="estAreaSummary">2,025</span> sq.ft</span>
+                            </div>
+                            <div class="flex justify-between">
+                                <span data-en="Architectural Planning:" data-ur="آرکیٹیکچرل پلاننگ:">Architectural Planning:</span>
+                                <span class="font-bold text-emerald-400" data-en="Included in Turnkey" data-ur="پیکج میں شامل">Included in Turnkey</span>
+                            </div>
+                        </div>
+
+                        <button type="button" id="sendEstimateWhatsapp" class="w-full py-4 px-5 rounded-xl bg-gradient-to-r from-emerald-500 to-emerald-600 hover:from-emerald-400 hover:to-emerald-500 text-white font-bold text-sm shadow-lg flex items-center justify-center gap-2 transition cursor-pointer">
+                            <i class="fa-brands fa-whatsapp text-lg"></i>
+                            <span data-en="Send Estimate & Get Detailed BOQ" data-ur="واٹس ایپ پر مکمل تفصیل منگوائیں">Send Estimate & Get Detailed BOQ</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- STEP-BY-STEP PLANNING & CONSTRUCTION TIMELINE -->
+    <section id="process" class="py-20 bg-obsidian-900 blueprint-grid border-t border-white/5">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-14 reveal-up">
+                <span class="text-gold-400 font-bold text-xs sm:text-sm uppercase tracking-widest" data-en="Our Proven Methodology" data-ur="ہمارا طریقہ کار">Our Proven Methodology</span>
+                <h2 class="section-title font-display font-extrabold text-white mt-2 mb-3 urdu-heading" data-en="From Right Planning to Handover" data-ur="صحیح پلاننگ سے مکمل تعمیر تک">
+                    From Right Planning to Handover
+                </h2>
+                <p class="text-slate-400 text-sm sm:text-base" data-en="Every successful residential or commercial project begins with disciplined planning, accurate budgeting, and daily site engineering." data-ur="ہر کامیاب رہائشی یا کمرشل پروجیکٹ کی بنیاد درست منصوبہ بندی، شفاف بجٹ اور روزانہ سائٹ انجینئرنگ پر ہوتی ہے۔">
+                    Every successful residential or commercial project begins with disciplined planning, accurate budgeting, and daily site engineering.
+                </p>
+            </div>
+
+            <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- Step 1 -->
+                <div class="glass-card p-6 rounded-3xl relative reveal-up">
+                    <div class="text-4xl font-display font-extrabold text-gold-500/25 mb-3">01</div>
+                    <h3 class="text-lg font-bold text-white mb-2" data-en="Consultation & Soil Testing" data-ur="مشاورت اور زمین کا معائنہ">Consultation & Soil Testing</h3>
+                    <p class="text-slate-400 text-xs sm:text-sm leading-relaxed" data-en="We visit your plot in Lahore, assess soil bearing capacity, understand your family or business needs, and define a clear budget." data-ur="لاہور میں آپ کے پلاٹ کا وزٹ، مٹی کی مضبوطی کا جائزہ اور آپ کی ضروریات کے مطابق واضح بجٹ کی تیاری۔">
+                        We visit your plot in Lahore, assess soil bearing capacity, understand your family or business needs, and define a clear budget.
+                    </p>
+                </div>
+
+                <!-- Step 2 -->
+                <div class="glass-card p-6 rounded-3xl relative reveal-up delay-100">
+                    <div class="text-4xl font-display font-extrabold text-gold-500/25 mb-3">02</div>
+                    <h3 class="text-lg font-bold text-white mb-2" data-en="2D/3D Architectural Planning" data-ur="تھری ڈی نقشہ اور پلاننگ">2D/3D Architectural Planning</h3>
+                    <p class="text-slate-400 text-xs sm:text-sm leading-relaxed" data-en="Complete floor plans, structural steel drawings, MEP layouts, and photorealistic 3D front elevation before a single brick is laid." data-ur="تعمیر شروع کرنے سے پہلے مکمل فلور پلانز، سریا ڈرائنگز، اور تھری ڈی فرنٹ ایلیویشن کی تیاری۔">
+                        Complete floor plans, structural steel drawings, MEP layouts, and photorealistic 3D front elevation before a single brick is laid.
+                    </p>
+                </div>
+
+                <!-- Step 3 -->
+                <div class="glass-card p-6 rounded-3xl relative reveal-up delay-200">
+                    <div class="text-4xl font-display font-extrabold text-gold-500/25 mb-3">03</div>
+                    <h3 class="text-lg font-bold text-white mb-2" data-en="A+ Grey Structure Build" data-ur="مضبوط گرے اسٹرکچر کی تکمیل">A+ Grey Structure Build</h3>
+                    <p class="text-slate-400 text-xs sm:text-sm leading-relaxed" data-en="Strict quality checks on cement ratios, steel binding, curing schedules, and electrical/plumbing conduiting." data-ur="سیمنٹ کے تناسب، سریا باندھنے، کیورنگ اور الیکٹریکل/پلمبنگ پائپنگ کی سخت کوالٹی چیکنگ۔">
+                        Strict quality checks on cement ratios, steel binding, curing schedules, and electrical/plumbing conduiting.
+                    </p>
+                </div>
+
+                <!-- Step 4 -->
+                <div class="glass-card p-6 rounded-3xl relative reveal-up delay-300">
+                    <div class="text-4xl font-display font-extrabold text-gold-500/25 mb-3">04</div>
+                    <h3 class="text-lg font-bold text-white mb-2" data-en="Luxury Finishing & Handover" data-ur="شاندار فنشنگ اور چابی کی حوالگی">Luxury Finishing & Handover</h3>
+                    <p class="text-slate-400 text-xs sm:text-sm leading-relaxed" data-en="Precision tiling, woodwork, paint, sanitary fittings, final inspection checklist, and on-time key handover." data-ur="نفیس ٹائلز، لکڑی کا کام، پینٹ، سینیٹری فٹنگز اور مکمل معائنے کے بعد بروقت چابی کی حوالگی۔">
+                        Precision tiling, woodwork, paint, sanitary fittings, final inspection checklist, and on-time key handover.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT & CONSULTATION BOOKING SECTION -->
+    <section id="contact" class="py-20 bg-obsidian-950 border-t border-white/5">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-12 gap-10 items-start">
+                <!-- Left Contact Info -->
+                <div class="lg:col-span-5 space-y-6 reveal-left">
+                    <div>
+                        <span class="text-gold-400 font-bold text-xs sm:text-sm uppercase tracking-widest" data-en="Start Your Project Today" data-ur="آج ہی اپنے پروجیکٹ کا آغاز کریں">Start Your Project Today</span>
+                        <h2 class="section-title font-display font-extrabold text-white mt-2 mb-4 urdu-heading" data-en="Connect With Hassan Construction Company" data-ur="حسن کنسٹرکشن کمپنی سے رابطہ کریں">
+                            Connect With Hassan Construction Company
+                        </h2>
+                        <p class="text-slate-400 text-sm sm:text-base leading-relaxed" data-en="Book a free architectural consultation or site visit anywhere in Lahore. Fast responses via WhatsApp, direct call, or email." data-ur="لاہور میں کہیں بھی مفت مشاورت یا سائٹ وزٹ بک کرنے کے لیے واٹس ایپ، کال یا ای میل کے ذریعے فوری رابطہ کریں۔">
+                            Book a free architectural consultation or site visit anywhere in Lahore. Fast responses via WhatsApp, direct call, or email.
+                        </p>
+                    </div>
+
+                    <div class="space-y-4">
+                        <!-- Location -->
+                        <div class="glass-card p-4 rounded-2xl flex items-start gap-4">
+                            <div class="w-11 h-11 rounded-xl bg-gold-500/15 text-gold-400 flex items-center justify-center text-lg shrink-0">
+                                <i class="fa-solid fa-location-dot"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-white text-sm" data-en="Service Area & Office" data-ur="سروس ایریا اور آفس">Service Area & Office</h4>
+                                <p class="text-slate-400 text-xs sm:text-sm mt-0.5" data-en="Lahore, Pakistan (DHA, Bahria Town, Johar Town, Gulberg, Model Town, Lake City)" data-ur="لاہور، پاکستان (ڈی ایچ اے، بحریہ ٹاؤن، جوہر ٹاؤن، گلبرگ، ماڈل ٹاؤن، لیک سٹی)">
+                                    Lahore, Pakistan (DHA, Bahria Town, Johar Town, Gulberg, Model Town, Lake City)
+                                </p>
+                            </div>
+                        </div>
+
+                        <!-- WhatsApp & Phone -->
+                        <div class="glass-card p-4 rounded-2xl flex items-start gap-4">
+                            <div class="w-11 h-11 rounded-xl bg-emerald-500/15 text-emerald-400 flex items-center justify-center text-xl shrink-0">
+                                <i class="fa-brands fa-whatsapp"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-white text-sm" data-en="WhatsApp & Direct Call" data-ur="واٹس ایپ اور ڈائریکٹ کال">WhatsApp & Direct Call</h4>
+                                <a href="tel:+923244631616" class="block text-gold-400 hover:underline font-display font-bold text-base mt-0.5" dir="ltr">
+                                    +92 324 463 1616
+                                </a>
+                            </div>
+                        </div>
+
+                        <!-- Email -->
+                        <div class="glass-card p-4 rounded-2xl flex items-start gap-4">
+                            <div class="w-11 h-11 rounded-xl bg-gold-500/15 text-gold-400 flex items-center justify-center text-lg shrink-0">
+                                <i class="fa-solid fa-envelope"></i>
+                            </div>
+                            <div class="min-w-0">
+                                <h4 class="font-bold text-white text-sm" data-en="Official Email" data-ur="آفیشل ای میل">Official Email</h4>
+                                <a href="mailto:m.hassan075@yahoo.com" class="block text-slate-300 hover:text-gold-400 text-sm truncate mt-0.5" dir="ltr">
+                                    m.hassan075@yahoo.com
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Interactive Quote Form -->
+                <div class="lg:col-span-7 reveal-right">
+                    <div class="glass-card p-6 sm:p-10 rounded-3xl border border-gold-500/20">
+                        <h3 class="text-xl sm:text-2xl font-bold text-white mb-2" data-en="Request a Free Construction Quote" data-ur="مفت تعمیراتی تخمینہ حاصل کریں">Request a Free Construction Quote</h3>
+                        <p class="text-slate-400 text-xs sm:text-sm mb-6" data-en="Share your plot details below to send directly to Hassan Construction Company on WhatsApp or Email." data-ur="اپنے پلاٹ کی تفصیل نیچے درج کریں اور براہ راست واٹس ایپ یا ای میل پر بھیجیں۔">
+                            Share your plot details below to send directly to Hassan Construction Company on WhatsApp or Email.
+                        </p>
+
+                        <form id="consultationForm" class="space-y-4">
+                            <div class="grid sm:grid-cols-2 gap-4">
+                                <div>
+                                    <label class="block text-xs font-semibold text-slate-300 mb-1.5" data-en="Your Full Name *" data-ur="آپ کا پورا نام *">Your Full Name *</label>
+                                    <input type="text" id="clientName" required placeholder="e.g. Usman Tariq" class="w-full px-4 py-3 rounded-xl bg-obsidian-900 border border-white/10 text-white placeholder-slate-500 focus:outline-none focus:border-gold-500 text-sm">
+                                </div>
+                                <div>
+                                    <label class="block text-xs font-semibold text-slate-300 mb-1.5" data-en="Phone / WhatsApp *" data-ur="فون / واٹس ایپ نمبر *">Phone / WhatsApp *</label>
+                                    <input type="tel" id="clientPhone" required placeholder="+92 300 1234567" dir="ltr" class="w-full px-4 py-3 rounded-xl bg-obsidian-900 border border-white/10 text-white placeholder-slate-500 focus:outline-none focus:border-gold-500 text-sm">
+                                </div>
+                            </div>
+
+                            <div class="grid sm:grid-cols-2 gap-4">
+                                <div>
+                                    <label class="block text-xs font-semibold text-slate-300 mb-1.5" data-en="Project Type" data-ur="پروجیکٹ کی نوعیت">Project Type</label>
+                                    <select id="projectType" class="w-full px-4 py-3 rounded-xl bg-obsidian-900 border border-white/10 text-white focus:outline-none focus:border-gold-500 text-sm">
+                                        <option value="Residential House (Turnkey)">Residential House (Turnkey)</option>
+                                        <option value="Residential Grey Structure">Residential Grey Structure</option>
+                                        <option value="Commercial Building / Plaza">Commercial Building / Plaza</option>
+                                        <option value="2D/3D Architectural Planning">2D/3D Architectural Planning</option>
+                                        <option value="Home Renovation / Interior">Home Renovation / Interior</option>
+                                    </select>
+                                </div>
+                                <div>
+                                    <label class="block text-xs font-semibold text-slate-300 mb-1.5" data-en="Society / Location in Lahore" data-ur="لاہور میں سوسائٹی / علاقہ">Society / Location in Lahore</label>
+                                    <input type="text" id="projectLocation" placeholder="e.g. DHA Phase 6 / Bahria Town" class="w-full px-4 py-3 rounded-xl bg-obsidian-900 border border-white/10 text-white placeholder-slate-500 focus:outline-none focus:border-gold-500 text-sm">
+                                </div>
+                            </div>
+
+                            <div>
+                                <label class="block text-xs font-semibold text-slate-300 mb-1.5" data-en="Plot Size & Requirements" data-ur="پلاٹ کا سائز اور دیگر تفصیلات">Plot Size & Requirements</label>
+                                <textarea id="projectNotes" rows="3" placeholder="e.g. 10 Marla plot, looking for complete turnkey construction..." class="w-full px-4 py-3 rounded-xl bg-obsidian-900 border border-white/10 text-white placeholder-slate-500 focus:outline-none focus:border-gold-500 text-sm"></textarea>
+                            </div>
+
+                            <div class="pt-2 grid sm:grid-cols-2 gap-3">
+                                <button type="submit" class="w-full py-3.5 px-5 rounded-xl bg-gradient-to-r from-emerald-500 to-emerald-600 hover:from-emerald-400 hover:to-emerald-500 text-white font-bold text-sm shadow-lg flex items-center justify-center gap-2 transition cursor-pointer">
+                                    <i class="fa-brands fa-whatsapp text-lg"></i>
+                                    <span data-en="Send via WhatsApp" data-ur="واٹس ایپ پر بھیجیں">Send via WhatsApp</span>
+                                </button>
+                                <button type="button" id="emailInquiryBtn" class="w-full py-3.5 px-5 rounded-xl bg-obsidian-800 hover:bg-obsidian-850 border border-gold-500/35 text-gold-400 font-bold text-sm flex items-center justify-center gap-2 transition cursor-pointer">
+                                    <i class="fa-solid fa-envelope"></i>
+                                    <span data-en="Send via Email" data-ur="ای میل پر بھیجیں">Send via Email</span>
+                                </button>
+                            </div>
+                        </form>
+
+                        <!-- Status Toast Box -->
+                        <div id="statusToast" class="hidden mt-4 p-3.5 rounded-xl bg-emerald-500/15 border border-emerald-500/40 text-emerald-300 text-xs sm:text-sm flex items-center gap-2">
+                            <i class="fa-solid fa-circle-check text-base shrink-0"></i>
+                            <span id="statusToastText">Redirecting to WhatsApp...</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-obsidian-950 border-t border-white/10 pt-12 pb-8 text-slate-400 text-xs">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row items-center justify-between gap-6 pb-8 border-b border-white/5">
+                <div class="flex items-center gap-3.5">
+                    <div class="w-12 h-12 rounded-full p-0.5 bg-gradient-to-br from-gold-400 to-gold-600 shadow-lg shadow-gold-500/20 shrink-0">
+                        <img src="https://scontent.fbhv1-1.fna.fbcdn.net/v/t39.30808-6/899447181_1605364158273023_1750859812721453980_n.jpg?stp=dst-jpg_tt6&cstp=mx1254x1254&ctp=s1254x1254&_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=6ee11a&_nc_ohc=oHptXkcvew4Q7kNvwGf-NFK&_nc_oc=Adpb-gJo3ExlCdHnQ_J2Qzurrk3aY7l3Y-oiwPR1AiG6M1pWJ_-mXQiBDa4Y1kW6NBw&_nc_zt=23&_nc_ht=scontent.fbhv1-1.fna&_nc_gid=ouoR_-kGRe83fABIFdM5uA&_nc_ss=7b3a8&oh=00_AQVZblgdevLJDi26kib9unBapUkbtBVYZ_PXXFnit8XiKg&oe=6B1CC186"
+                             onerror="this.onerror=null;this.src='https://placehold.co/120x120/0B0F17/F59E0B?text=HCC';"
+                             alt="Hassan Construction Company Logo"
+                             class="w-full h-full rounded-full object-cover aspect-square bg-obsidian-950">
+                    </div>
+                    <div>
+                        <div class="text-white font-display font-bold text-sm sm:text-base">HASSAN CONSTRUCTION COMPANY</div>
+                        <div class="text-gold-400 text-[11px]" data-en="Residential & Commercial Construction in Lahore" data-ur="لاہور میں رہائشی اور کمرشل تعمیرات">Residential & Commercial Construction in Lahore</div>
+                    </div>
+                </div>
+
+                <div class="flex flex-wrap items-center justify-center gap-4">
+                    <a href="https://wa.me/923244631616" target="_blank" class="px-4 py-2 rounded-xl bg-obsidian-800 hover:bg-emerald-600 text-white transition flex items-center gap-2">
+                        <i class="fa-brands fa-whatsapp"></i> +92 324 463 1616
+                    </a>
+                    <a href="mailto:m.hassan075@yahoo.com" class="px-4 py-2 rounded-xl bg-obsidian-800 hover:bg-gold-500 hover:text-obsidian-950 text-white transition flex items-center gap-2">
+                        <i class="fa-solid fa-envelope"></i> m.hassan075@yahoo.com
+                    </a>
+                </div>
+            </div>
+
+            <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-slate-500">
+                <p data-en="© 2026 Hassan Construction Company Lahore. All Rights Reserved." data-ur="© 2026 حسن کنسٹرکشن کمپنی لاہور۔ جملہ حقوق محفوظ ہیں۔">© 2026 Hassan Construction Company Lahore. All Rights Reserved.</p>
+                <p data-en="Sahi Planning • Quality Execution • Lahore, Pakistan" data-ur="صحیح پلاننگ • معیاری تعمیر • لاہور، پاکستان">Sahi Planning • Quality Execution • Lahore, Pakistan</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Mobile Sticky Bottom Quick-Action Bar (< 640px) -->
+    <div class="sm:hidden fixed bottom-0 inset-x-0 z-50 bg-obsidian-950/95 backdrop-blur-md border-t border-white/10 px-3 py-2 grid grid-cols-2 gap-2.5 shadow-2xl">
+        <a href="tel:+923244631616" class="py-2.5 px-3 rounded-xl bg-gold-500 text-obsidian-950 font-bold text-xs flex items-center justify-center gap-1.5 min-h-[42px]" dir="ltr">
+            <i class="fa-solid fa-phone"></i>
+            <span>0324-4631616</span>
+        </a>
+        <a href="https://wa.me/923244631616?text=Assalam-o-Alaikum%20Hassan%20Construction%20Company!" target="_blank" class="py-2.5 px-3 rounded-xl bg-emerald-600 text-white font-bold text-xs flex items-center justify-center gap-1.5 min-h-[42px]">
+            <i class="fa-brands fa-whatsapp text-base"></i>
+            <span data-en="WhatsApp" data-ur="واٹس ایپ">WhatsApp</span>
+        </a>
+    </div>
+
+    <!-- Floating Desktop WhatsApp Button -->
+    <a href="https://wa.me/923244631616?text=Assalam-o-Alaikum%20Hassan%20Construction%20Company!%20I%20want%20to%20discuss%20a%20construction%20project%20in%20Lahore."
+       target="_blank"
+       aria-label="Chat on WhatsApp"
+       class="hidden sm:flex fixed bottom-6 right-6 z-50 w-14 h-14 rounded-full bg-emerald-500 hover:bg-emerald-600 text-white shadow-2xl items-center justify-center text-2xl transition transform hover:scale-110 whatsapp-glow">
+        <i class="fa-brands fa-whatsapp"></i>
+    </a>
+
+    <!-- Complete Interactive & Animation Engine -->
+    <script>
+        (function () {
+            let currentLang = 'en';
+            const whatsappNumber = '923244631616';
+            const companyEmail = 'm.hassan075@yahoo.com';
+
+            // 1. Preloader Animation
+            window.addEventListener('load', () => {
+                const bar = document.getElementById('loaderBar');
+                const preloader = document.getElementById('preloader');
+                if (bar) bar.style.width = '100%';
+                setTimeout(() => {
+                    if (preloader) {
+                        preloader.style.opacity = '0';
+                        setTimeout(() => preloader.classList.add('hidden'), 650);
+                    }
+                }, 450);
+            });
+
+            // 2. Scroll Reveal Observer & Animated Number Counters
+            const revealElements = document.querySelectorAll('.reveal-up, .reveal-left, .reveal-right, .reveal-scale');
+            const revealObserver = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('is-visible');
+                        revealObserver.unobserve(entry.target);
+                    }
+                });
+            }, { threshold: 0.12 });
+
+            revealElements.forEach(el => revealObserver.observe(el));
+
+            // Animated Counters
+            const counters = document.querySelectorAll('.counter');
+            const counterObserver = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        const el = entry.target;
+                        const target = parseInt(el.getAttribute('data-target'), 10);
+                        const duration = 1600;
+                        const startTime = performance.now();
+
+                        function updateCounter(now) {
+                            const elapsed = now - startTime;
+                            const progress = Math.min(elapsed / duration, 1);
+                            const easeOut = 1 - Math.pow(1 - progress, 3);
+                            el.textContent = Math.floor(easeOut * target).toLocaleString();
+                            if (progress < 1) {
+                                requestAnimationFrame(updateCounter);
+                            } else {
+                                el.textContent = target.toLocaleString();
+                            }
+                        }
+                        requestAnimationFrame(updateCounter);
+                        counterObserver.unobserve(el);
+                    }
+                });
+            }, { threshold: 0.4 });
+
+            counters.forEach(c => counterObserver.observe(c));
+
+            // 3. Bilingual Language Switcher (English <-> Urdu)
+            const langToggleBtn = document.getElementById('langToggle');
+            const langLabel = document.getElementById('langLabel');
+
+            function switchLanguage() {
+                currentLang = currentLang === 'en' ? 'ur' : 'en';
+                const htmlEl = document.documentElement;
+                htmlEl.setAttribute('lang', currentLang);
+                htmlEl.setAttribute('dir', currentLang === 'ur' ? 'rtl' : 'ltr');
+                if (langLabel) {
+                    langLabel.textContent = currentLang === 'ur' ? 'English' : 'اردو';
+                }
+
+                document.querySelectorAll('[data-en][data-ur]').forEach(el => {
+                    const text = el.getAttribute(currentLang === 'ur' ? 'data-ur' : 'data-en');
+                    if (text) el.textContent = text;
+                });
+            }
+
+            if (langToggleBtn) {
+                langToggleBtn.addEventListener('click', switchLanguage);
+            }
+
+            // 4. Mobile Menu Toggle
+            const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+            const mobileMenu = document.getElementById('mobileMenu');
+            const mobileMenuIcon = document.getElementById('mobileMenuIcon');
+
+            function toggleMobileDrawer(forceClose = false) {
+                if (!mobileMenu || !mobileMenuIcon) return;
+                const isHidden = forceClose ? true : mobileMenu.classList.contains('hidden');
+                if (forceClose || !isHidden) {
+                    mobileMenu.classList.add('hidden');
+                    mobileMenuIcon.classList.remove('fa-xmark');
+                    mobileMenuIcon.classList.add('fa-bars');
+                } else {
+                    mobileMenu.classList.remove('hidden');
+                    mobileMenuIcon.classList.remove('fa-bars');
+                    mobileMenuIcon.classList.add('fa-xmark');
+                }
+            }
+
+            if (mobileMenuBtn) {
+                mobileMenuBtn.addEventListener('click', () => toggleMobileDrawer(false));
+            }
+            document.querySelectorAll('.mobile-nav-link').forEach(link => {
+                link.addEventListener('click', () => toggleMobileDrawer(true));
+            });
+
+            // 5. Project Portfolio Filter
+            const filterBtns = document.querySelectorAll('.filter-btn');
+            const projectCards = document.querySelectorAll('.project-card');
+
+            filterBtns.forEach(btn => {
+                btn.addEventListener('click', () => {
+                    const filter = btn.getAttribute('data-filter');
+                    filterBtns.forEach(b => {
+                        b.classList.remove('bg-gold-500', 'text-obsidian-950', 'font-bold');
+                        b.classList.add('bg-obsidian-800', 'text-slate-300', 'border', 'border-white/10');
+                    });
+                    btn.classList.remove('bg-obsidian-800', 'text-slate-300', 'border', 'border-white/10');
+                    btn.classList.add('bg-gold-500', 'text-obsidian-950', 'font-bold');
+
+                    projectCards.forEach(card => {
+                        const cats = card.getAttribute('data-category') || '';
+                        if (filter === 'all' || cats.includes(filter)) {
+                            card.classList.remove('hidden');
+                        } else {
+                            card.classList.add('hidden');
+                        }
+                    });
+                });
+            });
+
+            // Project Card Direct WhatsApp Inquiry
+            document.querySelectorAll('.project-inquire-btn').forEach(btn => {
+                btn.addEventListener('click', () => {
+                    const projectTitle = btn.getAttribute('data-project');
+                    const msg = currentLang === 'ur'
+                        ? `السلام علیکم حسن کنسٹرکشن کمپنی! میں لاہور میں "${projectTitle}" جیسے پروجیکٹ کی تعمیر اور ریٹس کے بارے میں معلومات چاہتا ہوں۔`
+                        : `Assalam-o-Alaikum Hassan Construction Company! I am interested in "${projectTitle}" in Lahore. Please share construction rates and planning details.`;
+                    window.open(`https://wa.me/${whatsappNumber}?text=${encodeURIComponent(msg)}`, '_blank');
+                });
+            });
+
+            // 6. Interactive Lahore Construction Cost Estimator
+            let selectedSize = '5 Marla';
+            let selectedSqft = 2025;
+            let selectedRate = 5400;
+            let selectedPkg = 'Turnkey A-Class';
+
+            const sqftRange = document.getElementById('sqftRange');
+            const sqftDisplay = document.getElementById('sqftDisplay');
+            const estTotalDisplay = document.getElementById('estTotalDisplay');
+            const estUnitDisplay = document.getElementById('estUnitDisplay');
+            const estExactPkr = document.getElementById('estExactPkr');
+            const estPkgLabel = document.getElementById('estPkgLabel');
+            const estSizeLabel = document.getElementById('estSizeLabel');
+            const estAreaSummary = document.getElementById('estAreaSummary');
+
+            function updateEstimator() {
+                const totalPkr = selectedSqft * selectedRate;
+                if (sqftDisplay) sqftDisplay.textContent = selectedSqft.toLocaleString();
+                if (estAreaSummary) estAreaSummary.textContent = selectedSqft.toLocaleString();
+                if (estExactPkr) estExactPkr.textContent = totalPkr.toLocaleString();
+                if (estPkgLabel) estPkgLabel.textContent = selectedPkg;
+                if (estSizeLabel) estSizeLabel.textContent = selectedSize;
+
+                if (totalPkr >= 10000000) {
+                    const crores = (totalPkr / 10000000).toFixed(2);
+                    if (estTotalDisplay) estTotalDisplay.textContent = crores;
+                    if (estUnitDisplay) estUnitDisplay.textContent = 'Crore';
+                } else {
+                    const lacs = (totalPkr / 100000).toFixed(2);
+                    if (estTotalDisplay) estTotalDisplay.textContent = lacs;
+                    if (estUnitDisplay) estUnitDisplay.textContent = 'Lac';
+                }
+            }
+
+            document.querySelectorAll('.size-pill').forEach(pill => {
+                pill.addEventListener('click', () => {
+                    document.querySelectorAll('.size-pill').forEach(p => {
+                        p.classList.remove('bg-gold-500', 'text-obsidian-950');
+                        p.classList.add('bg-obsidian-800', 'text-slate-300', 'border', 'border-white/10');
+                    });
+                    pill.classList.remove('bg-obsidian-800', 'text-slate-300', 'border', 'border-white/10');
+                    pill.classList.add('bg-gold-500', 'text-obsidian-950');
+
+                    selectedSize = pill.getAttribute('data-label');
+                    selectedSqft = parseInt(pill.getAttribute('data-sqft'), 10);
+                    if (sqftRange) sqftRange.value = selectedSqft;
+                    updateEstimator();
+                });
+            });
+
+            if (sqftRange) {
+                sqftRange.addEventListener('input', () => {
+                    selectedSqft = parseInt(sqftRange.value, 10);
+                    updateEstimator();
+                });
+            }
+
+            document.querySelectorAll('.pkg-pill').forEach(pill => {
+                pill.addEventListener('click', () => {
+                    document.querySelectorAll('.pkg-pill').forEach(p => {
+                        p.classList.remove('bg-gold-500/20', 'border-2', 'border-gold-500');
+                        p.classList.add('bg-obsidian-800', 'border', 'border-white/10');
+                        const titleEl = p.querySelector('div:first-child');
+                        if (titleEl) {
+                            titleEl.classList.remove('text-gold-400');
+                            titleEl.classList.add('text-white');
+                        }
+                    });
+                    pill.classList.remove('bg-obsidian-800', 'border', 'border-white/10');
+                    pill.classList.add('bg-gold-500/20', 'border-2', 'border-gold-500');
+                    const activeTitle = pill.querySelector('div:first-child');
+                    if (activeTitle) {
+                        activeTitle.classList.remove('text-white');
+                        activeTitle.classList.add('text-gold-400');
+                    }
+
+                    selectedRate = parseInt(pill.getAttribute('data-rate'), 10);
+                    selectedPkg = pill.getAttribute('data-pkg');
+                    updateEstimator();
+                });
+            });
+
+            const sendEstBtn = document.getElementById('sendEstimateWhatsapp');
+            if (sendEstBtn) {
+                sendEstBtn.addEventListener('click', () => {
+                    const totalPkr = (selectedSqft * selectedRate).toLocaleString();
+                    const msg = `Assalam-o-Alaikum Hassan Construction Company!\nI used your Lahore Construction Cost Estimator:\n• Category: ${selectedSize}\n• Covered Area: ${selectedSqft.toLocaleString()} sq.ft\n• Package: ${selectedPkg}\n• Estimated Budget: PKR ${totalPkr}\n\nPlease share a detailed BOQ & consultation schedule.`;
+                    window.open(`https://wa.me/${whatsappNumber}?text=${encodeURIComponent(msg)}`, '_blank');
+                });
+            }
+
+            updateEstimator();
+
+            // 7. Consultation Form (WhatsApp & Email)
+            const consultationForm = document.getElementById('consultationForm');
+            const emailInquiryBtn = document.getElementById('emailInquiryBtn');
+            const statusToast = document.getElementById('statusToast');
+            const statusToastText = document.getElementById('statusToastText');
+
+            function showToast(msg) {
+                if (!statusToast || !statusToastText) return;
+                statusToastText.textContent = msg;
+                statusToast.classList.remove('hidden');
+            }
+
+            if (consultationForm) {
+                consultationForm.addEventListener('submit', (e) => {
+                    e.preventDefault();
+                    const name = document.getElementById('clientName').value.trim();
+                    const phone = document.getElementById('clientPhone').value.trim();
+                    const type = document.getElementById('projectType').value;
+                    const loc = document.getElementById('projectLocation').value.trim() || 'Lahore';
+                    const notes = document.getElementById('projectNotes').value.trim() || 'Please contact me for project planning.';
+
+                    showToast(currentLang === 'ur' ? 'واٹس ایپ کھولا جا رہا ہے...' : 'Opening WhatsApp with your project inquiry...');
+                    const msg = `*New Construction Inquiry — Hassan Construction Company*\n*Name:* ${name}\n*Phone:* ${phone}\n*Project Type:* ${type}\n*Location:* ${loc}\n*Details:* ${notes}`;
+                    setTimeout(() => {
+                        window.open(`https://wa.me/${whatsappNumber}?text=${encodeURIComponent(msg)}`, '_blank');
+                    }, 350);
+                });
+            }
+
+            if (emailInquiryBtn) {
+                emailInquiryBtn.addEventListener('click', () => {
+                    const name = document.getElementById('clientName').value.trim() || 'Prospective Client';
+                    const phone = document.getElementById('clientPhone').value.trim() || 'Not provided';
+                    const type = document.getElementById('projectType').value;
+                    const loc = document.getElementById('projectLocation').value.trim() || 'Lahore';
+                    const notes = document.getElementById('projectNotes').value.trim() || 'Please share construction rates & planning details.';
+
+                    showToast(currentLang === 'ur' ? 'ای میل ایپ کھولی جا رہی ہے...' : `Opening email client (${companyEmail})...`);
+                    const subject = `Construction Inquiry: ${type} in ${loc} (${name})`;
+                    const body = `Name: ${name}\nPhone/WhatsApp: ${phone}\nProject Type: ${type}\nLocation: ${loc}\n\nDetails:\n${notes}`;
+                    window.location.href = `mailto:${companyEmail}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+                });
+            }
+        })();
+    </script>
+</body>
+</html>
